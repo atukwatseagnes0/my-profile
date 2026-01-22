@@ -1,0 +1,65 @@
+.AGNES {
+    height: 56px;
+    width: 60%;
+    background-color: brown;
+    margin: auto;
+    padding-top: 20px;
+    margin-bottom: 15px;
+}
+
+
+.home {
+    background-color: green;
+    height: 45px
+}
+
+.about {
+    background-color: blue;
+    height: 45px;
+
+}
+
+.contact {
+    background-color: blueviolet;
+    height: 45px
+}
+
+.matooke {
+    background-color: brown;
+    height: 45px;
+    font-size: 40px;
+}
+
+.rice {
+    background-color: aquamarine;
+    height: 100px;
+    font-size: 47px;
+    width: 60%;
+}
+
+
+.boy{
+  height: 400px;  
+  font-size: 20px;
+  width:86% ;
+  background-color: bisque;
+  margin: auto;
+  margin-bottom: 15px;
+}
+.girl{
+    height: 100px;
+    width: 86%;
+    font-size: 50px;
+    background-color: aqua;
+    margin: auto;
+    margin-bottom: 15px;
+
+}
+.woman{
+    height: 100px;
+    font-size:40px ;
+    width: 86%;
+    background-color: blueviolet;
+    margin: auto;
+    margin-bottom: 15px;
+    }

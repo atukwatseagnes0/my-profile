@@ -1,0 +1,88 @@
+.AGNES {
+    width: 50%;
+    height: 22px;
+    background-color: greenyellow;
+    margin: auto;
+    margin-bottom: 30px;
+    padding-top: 20px;
+    padding-bottom: 0%;
+
+}
+
+.SUSAN {
+    width: 50%;
+    height: 400px;
+    background-color: palevioletred;
+    margin: auto;
+    margin-bottom: 20px;
+
+
+
+}
+
+.PENINAH{
+    width: 50%;
+    height: 150px;
+    background-color: red;
+    margin: auto;
+    margin-bottom: 10px;
+    padding-top: 39px;
+
+
+}
+
+.MARK {
+    width: 50%;
+    height: 35px;
+    background-color: pink;
+    margin: auto;
+    margin-bottom: 10px;
+}
+
+
+.JOHN{
+    margin-left: 100px;
+}
+
+.MERCY {
+    width: 500px;
+    height: 400px;
+    background-color: aqua;
+    float: left;
+    padding-top: 10px;
+
+
+}
+
+.two {
+    width: 250px;
+    height: 400px;
+    background-color: white;
+    float: right;
+}
+
+.MIREMBE{
+    width: 250px;
+    height: 200px;
+    background-color: chartreuse;
+    margin-bottom: 10px;
+
+}
+
+.DORAH {
+    width: 250px;
+    height: 190px;
+    background-color: chocolate;
+
+}
+
+.JACOB {
+    width: 250px;
+    height: 200px;
+
+}
+
+.table {
+    padding-top: 30px;
+
+}
